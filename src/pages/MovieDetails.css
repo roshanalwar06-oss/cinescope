@@ -1,0 +1,107 @@
+.loading {
+  text-align: center;
+  margin-top: 60px;
+  color: white;
+}
+
+.movie-details {
+  display: flex;
+  gap: 50px;
+  padding: 50px;
+  background: #111827;
+  color: white;
+  min-height: 100vh;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.poster-section img {
+  width: 320px;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0,0,0,.5);
+}
+
+.details-section {
+  max-width: 650px;
+}
+
+.details-section h1 {
+  font-size: 42px;
+  margin-bottom: 20px;
+}
+
+.details-section p {
+  margin: 15px 0;
+  line-height: 1.7;
+}
+
+.details-section strong {
+  color: #facc15;
+}
+
+/* ========================= */
+/* Tablet */
+/* ========================= */
+
+@media (max-width: 992px) {
+
+  .movie-details {
+    padding: 40px 25px;
+  }
+
+  .poster-section img {
+    width: 280px;
+  }
+
+  .details-section h1 {
+    font-size: 34px;
+  }
+
+}
+
+/* ========================= */
+/* Mobile */
+/* ========================= */
+
+@media (max-width:768px){
+
+  .movie-details{
+    flex-direction:column;
+    align-items:center;
+    text-align:center;
+    padding:30px 20px;
+  }
+
+  .poster-section img{
+    width:260px;
+  }
+
+  .details-section{
+    max-width:100%;
+  }
+
+  .details-section h1{
+    font-size:30px;
+  }
+
+}
+
+/* ========================= */
+/* Small Mobile */
+/* ========================= */
+
+@media(max-width:480px){
+
+  .poster-section img{
+    width:220px;
+  }
+
+  .details-section h1{
+    font-size:26px;
+  }
+
+  .details-section p{
+    font-size:15px;
+  }
+
+}
